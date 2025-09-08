@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+     <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main>
+        <header class="header">
+            <div class="logo">Believe</div>
+            <button class="menu-toggle" id="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="navbar">
+                <ul id="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li> <a href="#about">About Me</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li> <a href="#contacts">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <section id="home" class="home-container">
+            <h1>Hi, I'm Governor Believe</h1>
+            <h3>Frontend Developer</h3>
+            <p>I'm a passionate web development learner who loves turning ideas into interactive websites. I enjoy exploring HTML, CSS and JavaScript to bring creativity to life. Always curious, always coding. I'm on a mission to keep learning and building.</p>
+            <button class="hire-btn">HIRE ME<i class="fa-solid fa-arrow-right"></i></button>
+            <button class="chat-btn">CHAT ME<i class="fa-solid fa-arrow-right"></i></button>
+            <div>
+                <img src="filepath/img/084f73ef-f8a0-4bc0-b5b9-c18daef495fe-1.jpg" alt="believe-pics">
+            </div>
+        </section>
+        
+        <section id="about" class="about-container">
+            <h1>ABOUT ME</h1>
+            <p>I'm just getting started in web development, with a growing foundation in HTML, CSS, and JavaScript. What began as curiosity has turned into a real passion for building things on the web. I'm focused on learning, improving every day, and turning ideas into clean, functional code. This portfolio is a snapshot of my journey so far and there's a lot more to come.</p>
+        </section>
+        <section id="skills" class="skills-container">
+            <div class="skills-info">
+                <h1>SKILLS</h1>
+                <p>I've been learning the basic technologies of web development, including HTML, CSS, and JavaScript. I enjoy building clean, responsive layouts and exploring how code brings ideas to life. Every project helps me grow stronger in front-end development, and I'm excited to keep pushing my skills further.</p>
+            </div>
+            <div class="my-skills">
+                <h2>My Skills</h2>
+                <div class="cards">
+                    <div class="card">
+                        <h3>HTML</h3>
+                        <p class="card-info">Specialized in structuring and displaying contents on webs pages.</p>
+                        <i class="fa-brands fa-html5"></i>
+                    </div>
+                    <div class="card">
+                        <h3>CSS</h3>
+                        <p class="card-info">Specialized in formating HTML contents, including the layouts, color, fonts and responsiveness</p>
+                        <i class="fa-brands fa-css3-alt"></i>
+                    </div>
+                    <div class="card">
+                        <h3>JAVASCRIPT</h3>
+                        <p class="card-info">Specialized in adding intaractivity, and functionality to websites</p>
+                        <i class="fa-brands fa-js"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="contacts">
+            <h2 class="review-me">Contact Me</h2>
+            <div class="contact-container">
+                <div class="contact-form-section">
+                    <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" class="contact-form">
+                      <label for="name">Name</label>
+                      <input type="text" name="name" id="name" required />
+                    
+                      <label for="email">Email</label>
+                      <input type="email" name="email" id="email" required />
+                    
+                      <label for="message">Message</label>
+                      <textarea name="message" id="message" rows="5" required></textarea>
+                    
+                      <button type="submit">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info-card">
+                    <h3>Governor Believe</h3>
+                    <p>Email: <a href="mailto:governorbelieve46@mail.com">governorbelieve46@mail.com  📩</a></p>
+                    <p>Location: PTI, WARRI, NIGERIA 🗺️</p>
+                    <p>tel: +2349165711629 ☎️</p>
+                    <div class="social-links">
+                      <a href="#"><i class="fa-brands fa-github"></i></a>
+                      <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                      <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <div class="footer-container">
+                <p class="copy">&copy; 2025 Governor Believe. All rights reserved.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script>
+        // Mobile menu toggle
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+        
+        // Close menu when a link is clicked
+        const navLinks = document.querySelectorAll('.navbar a');
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
